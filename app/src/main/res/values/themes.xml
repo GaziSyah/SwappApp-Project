@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SwapFlex" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sf_primary</item>
+        <item name="colorOnPrimary">@color/sf_on_primary</item>
+        <item name="colorPrimaryContainer">@color/sf_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/sf_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/sf_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/sf_on_secondary_container</item>
+        <item name="android:colorBackground">@color/sf_background</item>
+        <item name="colorSurface">@color/sf_background</item>
+        <item name="colorOnSurface">@color/sf_on_surface</item>
+        <item name="colorSurfaceVariant">@color/sf_surface_variant</item>
+        <item name="colorSurfaceContainerHighest">@color/sf_card</item>
+    </style>
+</resources>

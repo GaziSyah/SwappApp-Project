@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwapFlex</string>
+    <string name="app_tagline">Virtual RAM / Swap Manager</string>
+
+    <string name="mode_auto">Auto</string>
+    <string name="mode_root">Root</string>
+    <string name="mode_nonroot">Non-Root</string>
+
+    <string name="card_ram">RAM Fisik</string>
+    <string name="card_swap">Swap dan Penyimpanan</string>
+    <string name="card_control">Kontrol Swap</string>
+    <string name="card_tuning">Tuning Kernel (khusus Root)</string>
+
+    <string name="btn_activate">Aktifkan Swap</string>
+    <string name="btn_deactivate">Matikan Swap (Unmount saja)</string>
+    <string name="btn_delete">Hapus File Swap Permanen</string>
+    <string name="btn_apply_tuning">Terapkan Tuning</string>
+    <string name="btn_drop_caches">Drop Caches</string>
+    <string name="btn_apply_zram">Terapkan ZRAM</string>
+
+    <string name="zram_algo_hint">Algoritma kompresi ZRAM</string>
+    <string name="tuning_hint">Swappiness rendah = sistem lebih jarang memakai swap (lebih responsif). vfs_cache_pressure otomatis diset 50. Swapfile selalu diberi prioritas di bawah ZRAM agar ZRAM dipakai lebih dulu.</string>
+    <string name="boot_toggle">Aktifkan swap otomatis saat boot</string>
+    <string name="nonroot_note">Mode Non-Root: Android tanpa root tidak mengizinkan swapon, jadi mode ini hanya mengalokasikan file di penyimpanan privat aplikasi dan memicu GC / pembersihan cache. Ini tidak menambah RAM virtual sungguhan seperti mode Root.</string>
+</resources>

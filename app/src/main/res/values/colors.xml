@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sf_primary">#006A6A</color>
+    <color name="sf_on_primary">#FFFFFF</color>
+    <color name="sf_primary_container">#6FF7F6</color>
+    <color name="sf_on_primary_container">#002020</color>
+    <color name="sf_secondary_container">#CCE8E7</color>
+    <color name="sf_on_secondary_container">#051F1F</color>
+    <color name="sf_background">#F4FBFA</color>
+    <color name="sf_on_surface">#161D1D</color>
+    <color name="sf_surface_variant">#DAE5E4</color>
+    <color name="sf_card">#E3EAE9</color>
+    <color name="sf_ok">#2E7D32</color>
+    <color name="sf_warn">#E65100</color>
+    <color name="sf_err">#BA1A1A</color>
+</resources>
