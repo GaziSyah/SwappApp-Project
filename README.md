@@ -62,3 +62,17 @@ This project uses **Gradle Kotlin DSL** and is configured with **GitHub Actions*
    ```bash
    git clone [https://github.com/GaziSyah/SwapMate.git](https://github.com/GaziSyah/SwapMate.git)
    cd SwapMate
+
+1. Build the debug APK using Gradle (requires JDK 17 and Android SDK API 34):
+```bash
+gradle assembleDebug
+```
+2. The compiled APK will be generated at:app/build/outputs/apk/debug/app-debug.apk
+
+⚠️ Disclaimer & Best Practices
+SD Card Wear & Speed: Using an external SD card as virtual memory performs frequent read/write operations. For best performance and longevity, use a high-endurance UHS-I U3 / A1 / A2 microSD card rather than older Class 4/6 cards.
+
+Recommended Swap Size: For most devices with 2 GB – 4 GB of physical RAM, a swap size between 512 MB and 2048 MB (2 GB) provides the best balance between multitasking stability and storage I/O speed.
+
+📄 License
+Distributed under the MIT License. See LICENSE for more information.
